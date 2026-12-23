@@ -1,5 +1,5 @@
 
-# 📊 DataVision
+# DataVision
 ### Veri Analiz ve Görselleştirme Platformu
 
 DataVision, Sistem Analizi dersi final projesi kapsamında
@@ -8,7 +8,7 @@ Kullanıcıların veri setlerini yüklemelerini, temizlemelerini,
 düzenlemelerini, istatistiksel olarak analiz etmelerini ve
 etkileşimli grafiklerle görselleştirmelerini sağlar.
 
-## 🎯 Projenin Amacı
+##  Projenin Amacı
 
 Turkcell Geleceği Yazanlar platformundaki veri bilimi
 eğitimlerinde öğrenilen teorik ve uygulamalı bilgileri,
@@ -18,7 +18,7 @@ Uygulama; anket sonuçları, öğrenci verileri, satış verileri
 ve benzeri tablo biçimindeki veri setlerinin analizinde
 kullanılabilir.
 
-## 🚀 Projenin Özellikleri
+##  Projenin Özellikleri
 
 ### 1. Genel Bakış
 - Toplam kayıt ve sütun sayısı
@@ -85,7 +85,7 @@ kaydedilebilir.
 | CSS | Arayüz tasarımı |
 | TOML | Uygulama tema ayarları |
 
-## 📚 Eğitimlerle İlişkisi
+##  Eğitimlerle İlişkisi
 
 Projenin geliştirilmesinde Turkcell Geleceği Yazanlar
 platformundaki aşağıdaki eğitimlerden yararlanılmıştır.
@@ -104,7 +104,7 @@ platformundaki aşağıdaki eğitimlerden yararlanılmıştır.
 Proje, keşifsel veri analizi ve veri hazırlama aşamalarına
 odaklanmaktadır. Makine öğrenmesi modeli içermemektedir.
 
-## 📁 Proje Klasör Yapısı
+##  Proje Klasör Yapısı
 
 ```text
 DataVision/
@@ -127,7 +127,7 @@ DataVision/
 └── README.md
 ```
 
-## ⚙️ Kurulum ve Çalıştırma
+##  Kurulum ve Çalıştırma
 
 Projenin çalıştırılması için Python gereklidir.
 Geliştirme sırasında Python 3.12 kullanılmıştır.
@@ -151,7 +151,7 @@ Varsayılan yerel adres:
 http://localhost:8501
 ```
 
-## 📊 Örnek Veri Seti
+##  Örnek Veri Seti
 
 Projede üniversite öğrencilerinin eğitim tercihleri,
 çalışma süreleri ve memnuniyet puanları üzerine hazırlanmış
@@ -165,7 +165,7 @@ Projede üniversite öğrencilerinin eğitim tercihleri,
 Veriler eğitim ve test amacıyla üretilmiş sentetik verilerdir.
 Gerçek kişilere ait anket sonuçları kullanılmamıştır.
 
-## 🔍 Uygulamanın Kullanımı
+## Uygulamanın Kullanımı
 
 1. Örnek veri setini yükleyin veya kendi dosyanızı seçin.
 2. Veri setinin genel özelliklerini inceleyin.
@@ -178,7 +178,7 @@ Gerçek kişilere ait anket sonuçları kullanılmamıştır.
 Veri ön işleme işlemleri güncel veri setine yansırken,
 manipülasyon sonuçları ayrı ön izleme tablolarında gösterilir.
 
-## 👩‍💻 Geliştirici
+##  Geliştirici
 
 **Sümeyye Asmakaya**
 
@@ -192,6 +192,6 @@ Bilgisayar Programcılığı
 
 **Yıl:** 2026
 
-## 📖 Eğitim Kaynağı
+##  Eğitim Kaynağı
 
 [Turkcell Geleceği Yazanlar](https://gelecegiyazanlar.turkcell.com.tr/)
