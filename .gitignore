@@ -1,0 +1,19 @@
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+*.pyo
+
+# Sanal ortam
+venv/
+.venv/
+
+# Hassas ayarlar
+.env
+.streamlit/secrets.toml
+
+# Editör dosyaları
+.vscode/
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db

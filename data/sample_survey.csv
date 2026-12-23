@@ -1,0 +1,23 @@
+Katilimci_ID,Yas,Bolum,Sinif,Gunluk_Calisma_Saati,Memnuniyet_Puani,Online_Egitim_Tercihi
+1,20,Bilgisayar Programciligi,2,3,5,Evet
+2,19,Bilgisayar Programciligi,1,2,4,Hayir
+3,21,Isletme,2,4,3,Evet
+4,20,Muhasebe,2,2,4,Evet
+5,22,Isletme,2,5,5,Hayir
+6,19,Bilgisayar Programciligi,1,1,2,Evet
+7,20,Muhasebe,1,3,4,Kararsiz
+8,21,Bilgisayar Programciligi,2,4,5,Evet
+9,20,Isletme,1,,3,Hayir
+10,22,Muhasebe,2,5,5,Evet
+11,,Bilgisayar Programciligi,2,3,4,Evet
+12,19,Isletme,1,2,2,Kararsiz
+13,21,Muhasebe,2,4,4,Hayir
+14,20,Bilgisayar Programciligi,2,3,,Evet
+15,23,Isletme,2,6,5,Hayir
+16,19,Muhasebe,1,1,3,Evet
+17,20,Bilgisayar Programciligi,1,2,4,Kararsiz
+18,21,Isletme,2,4,5,Evet
+19,22,Muhasebe,2,3,4,Hayir
+20,20,Bilgisayar Programciligi,2,5,5,Evet
+5,22,Isletme,2,5,5,Hayir
+8,21,Bilgisayar Programciligi,2,4,5,Evet
